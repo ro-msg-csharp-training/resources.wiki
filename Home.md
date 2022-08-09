@@ -1,1 +1,1 @@
-Welcome to the resources wiki!3
+Welcome to the resources wiki!1
